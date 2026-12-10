@@ -13,3 +13,10 @@ settings:
     optional: false
     help_text: |
       Enter the iframe source URL (e.g., https://example.com) or a complete iframe embed code.
+  sentry_dsn:
+    type: secret
+    title: Sentry DSN
+    optional: true
+    is_global: true
+    help_text: |
+      Enter your Sentry DSN to enable error tracking and monitoring.
